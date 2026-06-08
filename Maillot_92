@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>maillot_92</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            font-size: 32px;
+            font-weight: bold;
+            border-bottom: 1px solid gray;
+        }
+
+        .search-box {
+            text-align: center;
+            margin: 30px;
+        }
+
+        input {
+            width: 60%;
+            padding: 12px;
+            border-radius: 25px;
+            border: none;
+            font-size: 16px;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .product {
+            background: #111;
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 0;
+        }
+
+        a {
+            color: #4da6ff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>maillot_92</header>
+
+<div class="search-box">
+    <input type="text" placeholder="Rechercher des maillots...">
+</div>
+
+<div class="content">
+
+    <h2>Catalogue de maillots</h2>
+
+    <div class="product">
+        <h3>Maillots de football</h3>
+        <p>Maillots de clubs et équipes nationales disponibles.</p>
+        <p>Qualité : Réplique haute qualité</p>
+    </div>
+
+    <div class="product">
+        <h3>Nouveautés</h3>
+        <p>Les derniers maillots ajoutés régulièrement.</p>
+    </div>
+
+    <div class="product">
+        <h3>Tailles disponibles</h3>
+        <p>S, M, L, XL, XXL</p>
+    </div>
+
+    <div class="product">
+        <h3>Commande</h3>
+        <p>Contactez le vendeur pour les prix et la livraison.</p>
+    </div>
+
+    <div class="product">
+        <h3>Catalogue complet</h3>
+        <p>Voir le site original :</p>
+        <a href="https://fx16888yujia.x.yupoo.com/" target="_blank">
+            Accéder au catalogue
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
